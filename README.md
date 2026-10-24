@@ -138,6 +138,8 @@ luxe-inventory-management-system/
 
 ## 🚀 التشغيل في ٣ خطوات
 
+> **One click, macOS/Linux:** double-click `start.command` — it installs what is missing, starts the server on port 8888 and opens the browser. `stop.command` shuts it down.
+
 ```bash
 # 1) ارفع MySQL (أي طريقة: MAMP / XAMPP / Docker)
 docker run -d --name luxe_mysql -p 8889:3306 \

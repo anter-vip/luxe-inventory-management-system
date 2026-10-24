@@ -1,1 +1,11 @@
 .DS_Store
+
+# local run artifacts (start.command / stop.command)
+.server.log
+.server.pid
+.site.log
+.api.log
+.web.log
+.api.pid
+.web.pid
+.venv/
